@@ -1,0 +1,144 @@
+.cart-item {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  background-color: #ffffff;
+  border-radius: 1rem;
+  border: 1px solid #e9ecef;
+}
+
+.cart-item-image-wrapper {
+  width: 80px;
+  height: 80px;
+  border-radius: 1rem;
+  overflow: hidden;
+  background-color: #ebf0f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cart-item-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 6px;
+}
+
+.cart-item-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.cart-item-title {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #62748e;
+  line-height: 1.3;
+  overflow: hidden;
+  margin: 0;
+}
+
+.cart-item-price {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #363845;
+  margin: 0;
+}
+
+.cart-item-controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 0.7rem;
+}
+
+.quantity-btn {
+  width: 28px;
+  height: 28px;
+  border: none;
+  background-color: #007bff;
+  color: #ffffff;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  user-select: none;
+}
+
+.quantity-btn:hover {
+  background-color: #155dfb;
+}
+
+.quantity-btn:active {
+  transform: scale(0.95);
+  background-color: #1447e6;
+}
+
+.quantity-value {
+  min-width: 30px;
+  text-align: center;
+  font-weight: 600;
+  color: #363845;
+  font-size: 0.95rem;
+}
+
+.delete-btn {
+  padding: 0.4rem 0.8rem;
+  background-color: #ff2200;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.delete-btn:hover {
+  background-color: #e81f00;
+}
+
+.delete-btn:active {
+  transform: scale(0.95);
+  background-color: #d51c00;
+}
+
+.cart-item-total {
+  font-size: 0.9rem;
+  color: #363845;
+  font-weight: 500;
+  margin-top: 0.25rem;
+}
+
+.cart-item-total span {
+  font-weight: 700;
+}
+
+@media (max-width: 925px) {
+  .cart-item {
+    flex-direction: column;
+  }
+
+  .cart-item-image-wrapper {
+    width: 100%;
+    height: 150px;
+  }
+
+  .cart-item-controls {
+    flex-wrap: wrap;
+  }
+}
